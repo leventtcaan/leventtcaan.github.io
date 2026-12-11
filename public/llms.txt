@@ -1,0 +1,36 @@
+# Levent Can Ceylan
+
+> Software engineer and final-year Computer Engineering student at Akdeniz University, graduating June 2027.
+
+Antalya, Türkiye. Looking for software engineering roles, part-time during the final year and full-time from summer 2027.
+
+- [Portfolio](https://leventtcaan.github.io/)
+- [Email](mailto:ceylanleventcan@gmail.com)
+- [GitHub](https://github.com/leventtcaan)
+- [LinkedIn](https://www.linkedin.com/in/leventcanceylan/)
+
+## Next Call
+
+A solo iOS coaching app for lifting and diet (2026). Each week the app reads training, food, weight and progress photos and makes one call on what to change. A deterministic engine makes the call. A language model writes the explanation and cannot change the number.
+
+The Java and Spring Boot backend uses Spring Modulith. The Expo and React Native iOS client is generated from the OpenAPI contract that the server also uses. The app runs in Docker behind Caddy on a VPS Levent Can Ceylan set up. Architecture decision records are in the public repository.
+
+Version 1.0 passed App Store review in November 2026. The app is at 1.0.1 and has no ratings yet. Getting the first users is next.
+
+- [Next Call: Lift & Diet Coach on the App Store](https://apps.apple.com/app/id6819852276)
+- [Public source repository (keel)](https://github.com/leventtcaan/keel)
+
+## NutriScan
+
+Senior design project, team of 3, September 2026 – present. Levent Can Ceylan owns the architecture and the Python label pipeline. NutriScan reads a packaged food label from a photo and checks it against sourced rules for the user's health conditions.
+
+Label photo → text cleanup with Turkish normalization → ingredient matching using E-codes, Turkish plural forms and fuzzy matching → checks against a versioned rule table → result or "unverifiable". Every result shows its reason, source and coverage.
+
+## Experience and education
+
+- Garanti BBVA Teknoloji, long-term software engineering intern, Branch Channel Management, July 2026 – November 2026. Joined through the Garanti BBVA Talent Camp. Worked in an Agile team on a regulated banking codebase with automated tests and CI pipelines. Fixed bugs in a React and TypeScript branch operations app, wrote unit tests and took changes through code review. One example was a form-state fix with an updated unit test.
+- Karadeniz Holding, software engineering intern, June 2026 – July 2026. Worked with the technology team on internal operations and documented technical workflows.
+- Garanti BBVA, head office internship, two weeks in 2026.
+- Akdeniz University IT Department, part-time IT support assistant, April 2026 – June 2026. Hardware and software support for the university's IT services.
+- Akdeniz University, B.Sc. Computer Engineering, 2022 – June 2027 (expected).
+- Programs in 2026: Türkiye Siber Vatan 2027 (cybersecurity with AI) and Garanti BBVA Kariyerime İlk Adım.
