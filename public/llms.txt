@@ -13,7 +13,7 @@ Antalya, Türkiye. Looking for software engineering roles, part-time during the 
 
 An iOS coaching app for lifting and diet. Each week the app reads training, food, weight and progress photos and makes one call on what to change. A deterministic engine makes the call. A language model writes the explanation and cannot change the number.
 
-The Java and Spring Boot backend uses Spring Modulith. The Expo and React Native iOS client is generated from the OpenAPI contract that the server also uses. The app runs in Docker behind Caddy on a VPS Levent Can Ceylan set up. Architecture decisions are written down as decision records.
+The Java and Spring Boot backend uses Spring Modulith. The typed API client of the Expo and React Native iOS app is generated from the OpenAPI contract that the server also uses. The app runs in Docker behind Caddy on a VPS Levent Can Ceylan set up. Architecture decisions are written down as decision records.
 
 - [Next Call: Lift & Diet Coach on the App Store](https://apps.apple.com/app/id6819852276)
 
